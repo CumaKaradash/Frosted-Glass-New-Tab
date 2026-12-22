@@ -2,6 +2,8 @@
 
 **Frosted Focus** is an extension that replaces Chrome's default "New Tab" page with an aesthetic, minimalist "frosted glass" interface that helps you stay focused.
 
+<img src="docs/screenshot.png" alt="Frosted Focus new tab page with a clock and search box" width="800">
+
 ## Features
 
 - **Minimalist Design:** A clean interface free of distractions.
@@ -21,3 +23,7 @@ This project is built with modern frontend tooling (a Vite/React setup).
 - `manifest.json`: New Tab override settings.
 - `index.html`: Main entry point.
 - `assets/`: Compiled JS and CSS files.
+
+## License
+
+[MIT](LICENSE)
